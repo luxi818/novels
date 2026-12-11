@@ -1,2 +1,2 @@
-# novels
-小说风格主题demo
+# novelsweb demo
+网站风格主题demo
